@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Curves | Premium Unisex Salon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins;background:#0c0c0c;color:#fff}
+h1,h2,h3{font-family:Playfair Display}
+section{padding:80px 20px;max-width:1200px;margin:auto}
+a{text-decoration:none;color:inherit}
+
+/* HEADER */
+header{
+position:fixed;top:0;width:100%;
+background:rgba(0,0,0,0.9);
+display:flex;justify-content:space-between;
+padding:15px 25px;z-index:1000;
+}
+.logo{font-size:22px;font-weight:600}
+.menu-btn{font-size:28px;cursor:pointer}
+
+/* MENU */
+.menu{
+position:fixed;top:0;right:-100%;
+width:100%;height:100vh;
+background:#000;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;
+transition:0.4s;z-index:999
+}
+.menu a{font-size:26px;margin:15px}
+.menu.active{right:0}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+display:flex;align-items:center;
+padding:40px;
+}
+.hero-box{max-width:520px;background:rgba(0,0,0,0.6);padding:40px;border-radius:15px}
+.hero h1{font-size:48px}
+.btn{
+display:inline-block;margin-top:20px;
+padding:12px 30px;border-radius:30px;
+background:#25D366;color:#000;font-weight:600
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;margin-top:40px
+}
+.card{
+background:#161616;
+padding:25px;border-radius:18px
+}
+
+/* OWNER */
+.owner{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;align-items:center
+}
+.owner img{width:100%;border-radius:20px}
+
+/* BOOKING */
+form input,form select,form textarea{
+width:100%;padding:12px;margin:10px 0;
+border-radius:8px;border:none
+}
+form button{
+width:100%;padding:14px;
+background:#25D366;border:none;
+border-radius:30px;font-weight:600
+}
+
+/* GALLERY */
+.gallery img{
+width:100%;border-radius:15px
+}
+
+/* FLOATING ICONS */
+.float-btn{
+position:fixed;
+right:20px;
+width:60px;height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+color:#000;
+z-index:1000;
+box-shadow:0 0 15px rgba(0,0,0,0.5)
+}
+.whatsapp{bottom:25px;background:#25D366}
+.call{bottom:100px;background:#00bfff}
+
+.float-btn:hover{transform:scale(1.08)}
+
+@media(max-width:768px){
+.hero h1{font-size:36px}
+.owner{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Urban Curves</div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="menu" id="menu">
+<a href="#home" onclick="toggleMenu()">Home</a>
+<a href="#services" onclick="toggleMenu()">Services</a>
+<a href="#owner" onclick="toggleMenu()">Owner</a>
+<a href="#team" onclick="toggleMenu()">Team</a>
+<a href="#gallery" onclick="toggleMenu()">Gallery</a>
+<a href="#book" onclick="toggleMenu()">Book</a>
+</div>
+
+<section class="hero" id="home">
+<div class="hero-box">
+<h1>Luxury Salon Experience</h1>
+<p>Premium grooming, elite professionals & unforgettable service.</p>
+<a href="#book" class="btn">Book Appointment</a>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Signature Services</h2>
+<div class="grid">
+<div class="card"><h3>Hair Styling</h3><p>Precision cuts & modern styles.</p></div>
+<div class="card"><h3>Skin Care</h3><p>Advanced facials & cleanups.</p></div>
+<div class="card"><h3>Bridal Makeup</h3><p>High-end luxury bridal looks.</p></div>
+<div class="card"><h3>Spa Therapy</h3><p>Relaxation & rejuvenation.</p></div>
+</div>
+</section>
+
+<section id="owner">
+<h2>From The Founder</h2>
+<div class="owner">
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e">
+<div>
+<p>
+Urban Curves was built with one belief — every person deserves
+to feel confident, elegant and powerful. Our mission is not
+just grooming, but transformation.
+</p>
+<p><b>- Founder, Urban Curves</b></p>
+</div>
+</div>
+</section>
+
+<section id="team">
+<h2>Our Elite Team</h2>
+<div class="grid">
+<div class="card">Senior Hair Stylist</div>
+<div class="card">Celebrity Makeup Artist</div>
+<div class="card">Skin Therapist</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Work</h2>
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e">
+<img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3">
+</div>
+</section>
+
+<section id="book">
+<h2>Book Appointment</h2>
+<form onsubmit="sendWhatsApp();return false;">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Phone Number" required>
+<select id="service">
+<option>Hair Styling</option>
+<option>Facial</option>
+<option>Bridal Makeup</option>
+<option>Spa</option>
+</select>
+<textarea id="msg" placeholder="Preferred time / notes"></textarea>
+<button>Confirm Booking</button>
+</form>
+</section>
+
+<!-- FLOATING ICONS -->
+<a href="tel:9999999999" class="float-btn call">
+<i class="fas fa-phone"></i>
+</a>
+
+<a href="https://wa.me/919999999999" class="float-btn whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("active");
+}
+
+function sendWhatsApp(){
+let n=document.getElementById("name").value;
+let p=document.getElementById("phone").value;
+let s=document.getElementById("service").value;
+let m=document.getElementById("msg").value;
+let text=`Booking Request:%0AName: ${n}%0APhone: ${p}%0AService: ${s}%0AMessage: ${m}`;
+window.open("https://wa.me/919999999999?text="+text);
+}
+</script>
+
+</body>
+</html>
